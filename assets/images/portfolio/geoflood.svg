@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 123" fill="#12353c" font-family="Arial, sans-serif" font-weight="600" font-size="11">
+<title>Adaptive mesh with smaller cells along the advancing edge of floodwater.</title>
+<rect width="372" height="123" fill="#e7f3ef"/>
+<defs><marker id="tip" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#9a4929"/></marker></defs>
+<defs>
+<pattern id="coarse" width="35" height="35" patternUnits="userSpaceOnUse"><path d="M35 0H0V35" fill="none" stroke="#478170" stroke-width=".65"/></pattern>
+<pattern id="fine" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M7 0H0V7" fill="none" stroke="#478170" stroke-width=".65"/></pattern>
+<path id="front" d="M0 64C78 114 163 6 228 59S315 99 372 50"/>
+</defs>
+<path d="M0 64C78 114 163 6 228 59S315 99 372 50V123H0Z" fill="#abdcd4"/>
+<rect width="372" height="123" fill="url(#coarse)"/>
+<path d="M0 49H21V56H91V49H112V42H126V35H147V28H210V35H224V42H238V49H245V56H252V63H266V70H322V63H336V56H350V42H372V70H364V77H357V84H343V91H329V98H273V91H252V84H238V77H231V70H224V63H210V56H189V49H154V56H133V63H119V70H105V77H91V84H63V91H28V84H0Z" fill="url(#fine)"/>
+<use href="#front" fill="none" stroke="#00685f" stroke-width="1.7"/>
+<path d="M12 11H92V30H12ZM214 11H360V30H214Z" fill="#e7f3ef"/><text x="17" y="25">Dry terrain</text><text x="220" y="25">Refined mesh at front</text>
+<path d="M273 31L249 71" stroke="#9a4929" stroke-width="1.3" marker-end="url(#tip)"/><path d="M12 96H92V115H12Z" fill="#abdcd4"/><text x="17" y="110">Floodwater</text>
+</svg>

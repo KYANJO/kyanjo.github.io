@@ -2,12 +2,13 @@
 # Edit this file when: a project's links change, a new project ships, or a
 # project's status/description needs correcting.
 #
-# `blurb_card`   homepage + software-page lead sentence (identical wording there today)
+# `blurb_card`   project summary for the software page
 # `blurb_cv`     CV one-liner (may legitimately differ in phrasing/length from blurb_card)
 # `blurb_github` GitHub profile README one-liner (shortest)
 # `detail_html`  longer software-page paragraph(s); page-specific narrative, kept as-is
 # `applications` only present for CryoStack: its four first-class scientific applications
-# `order`    display order on the homepage / software page (CryoStack first)
+# `order`    sort for profile drafts and supporting software
+# number     display order for featured case studies on the homepage and software page
 # `cv_order` display order in the CV's "Selected Scientific Software" list,
 #            which has always listed ICESEE before CryoStack -- a distinct,
 #            equally legitimate presentation order kept as its own fact
@@ -19,21 +20,26 @@ projects:
   - id: cryostack
     name: CryoStack
     featured: true
+    question: "Can another lab repeat the run?"
+    diagram_alt: "A model configuration runs on a cluster or in the cloud, with a record of each experiment."
+    case_summary: "I develop workflows that let researchers configure an ice-sheet model in a browser, run it on a computing cluster or in the cloud, and return to the experiment record to inspect the setup and results."
+    evidence_label: "View the walkthrough"
+    evidence_url: "https://cryostack.eas.gatech.edu/docs/visual_walkthrough"
     order: 1
     cv_order: 2
     github_readme_order: 2
-    number: "01"
+    number: "04"
     symbol: "▥"
-    eyebrow: Scientific cyberinfrastructure
+    eyebrow: "Research computing"
     website: https://cryostack.eas.gatech.edu/
     github: https://github.com/ICESEE-project/CryoStack
     docs_url: https://cryostack.eas.gatech.edu/documentation
     tags_card: "Data · Models · HPC/Cloud"
     tags_software: "Data · Models · Assimilation · HPC/Cloud"
-    blurb_card: "A modular scientific cyberinfrastructure platform connecting cryosphere data, models, data assimilation, and heterogeneous computing environments."
+    blurb_card: "I develop computing workflows for CryoStack, where researchers can run ice-sheet models and examine Antarctic observations."
     blurb_cv: "A modular scientific cyberinfrastructure platform connecting cryosphere data, models, data assimilation, and heterogeneous computing environments."
     blurb_github: "modular scientific cyberinfrastructure connecting cryosphere data, models, data assimilation, and computing environments through CryoLauncher, ICESEE, Frozen Legacies, and LIVIST."
-    detail_html: "CryoStack brings together four first-class scientific applications: CryoLauncher, ICESEE, Frozen Legacies, and LIVIST. Each retains its scientific interface and workflow. <a href=\"https://cryostack.eas.gatech.edu/documentation\">Read the CryoStack documentation</a> for detailed guidance."
+    detail_html: "I connect browser-based experiment configuration to computing resources, keep track of individual runs and build reproducible software environments. Researchers can compare model runs, explore radar archives and inspect Antarctic temperature estimates. <a href=\"https://cryostack.eas.gatech.edu/docs/visual_walkthrough\">View the walkthrough</a>."
     show_in_github_readme: true
     applications:
       - id: cryolauncher
@@ -61,35 +67,45 @@ projects:
     name: ICESEE
     cv_display_name: "ICESEE (Ice Sheet State and Parameter Estimator)"
     featured: true
+    question: "What can moving ice reveal?"
+    diagram_alt: "A glacier flows over its bed and floats beyond the grounding line."
+    case_summary: "I coupled ice-sheet models with parallel data assimilation. In a synthetic experiment, we tracked the moving boundary where ice lifts off its bed without giving the model that boundary’s position."
+    evidence_label: "Study the experiment"
+    evidence_url: "https://arxiv.org/html/2603.26947v1#S4.SS2"
     order: 2
     cv_order: 1
     github_readme_order: 1
-    number: "02"
+    number: "01"
     symbol: "≋"
-    eyebrow: "State & parameter estimation"
+    eyebrow: "Ice-sheet dynamics"
     github: https://github.com/ICESEE-project/ICESEE
     tags_card: "Ensemble methods · MPI · Model coupling"
-    blurb_card: "Open-source, MPI-parallel ensemble data assimilation for ice-sheet and geophysical models."
+    blurb_card: "I lead development of the parallel software that connects observations to ice-sheet simulations."
     blurb_cv: "Open-source, MPI-parallel ensemble data assimilation framework for state and parameter estimation in ice-sheet and geophysical models."
     blurb_github: "MPI-parallel ensemble data assimilation for ice-sheet and geophysical models."
-    detail_html: "ICESEE (Ice Sheet State and Parameter Estimator) supports ensemble forecasting and state and parameter estimation for models such as ISSM, Icepack, and Lorenz-96. My work includes MPI-parallel workflows, model interfaces, and Python–MATLAB interoperability. It is both a scientific framework and a first-class application within CryoStack, with its own Local, Remote, and Cloud execution implementations."
+    detail_html: "I coupled ICESEE’s ensemble Kalman filter with ISSM and Icepack. The framework distributes forecasts and analysis across MPI processes, estimating the evolving state of the ice alongside uncertain parameters such as basal friction.</p><p>For ISSM, I built a bridge between Python and MATLAB so an ensemble of model runs can exchange information with the analysis code. <a href=\"../research/#ice-sheet\">See how we test what the model can infer</a>."
     show_in_github_readme: true
 
   - id: geoflood
     name: GeoFlood
     featured: true
+    question: "Where does the water go?"
+    diagram_alt: "Adaptive mesh with smaller cells along the advancing edge of floodwater."
+    case_summary: "For my PhD in Computing, I developed GeoFlood and designed and ran simulations of the Malpasset dam failure. I validated predicted peak water levels against measurements at 17 field sites and nine laboratory gauges."
+    evidence_label: "Read my dissertation"
+    evidence_url: "https://scholarworks.boisestate.edu/td/2290/"
     order: 3
     cv_order: 5
     github_readme_order: 3
     number: "03"
     symbol: "⌁"
-    eyebrow: Overland flood modeling
+    eyebrow: "Computational fluid dynamics"
     github: https://github.com/KYANJO/GeoFlood
     tags_card: "Finite volumes · AMR · CPU/GPU"
-    blurb_card: "A hybrid CPU/GPU computational model using finite volume methods and adaptive mesh refinement."
+    blurb_card: "I developed GeoFlood, a numerical model for overland flooding, during my PhD in Computing at Boise State University."
     blurb_cv: "Hybrid CPU/GPU computational model for overland flooding using finite volume methods and adaptive mesh refinement."
     blurb_github: "CPU/GPU flood modeling with finite volumes and adaptive mesh refinement."
-    detail_html: "Developed during my doctoral research at Boise State University. My work includes CPU/GPU benchmarking, CUDA-based Riemann solvers, and finite-volume methods for wet/dry interfaces."
+    detail_html: "I implemented finite-volume methods for the shallow-water equations and used adaptive meshes to resolve the moving boundary between wet and dry ground. I wrote CUDA Riemann solvers and benchmarked CPU and GPU performance.</p><p>I designed and ran dam-break simulations, including Malpasset, and compared my simulations with field data, laboratory observations and other numerical models. <a href=\"../research/#floods\">Explore the flood research</a>."
     show_in_github_readme: true
 
   - id: icesee-containers
@@ -126,17 +142,22 @@ projects:
     name: GT-DARE
     cv_display_name: "GT-DARE — Georgia Tech OSPO contributions"
     featured: true
+    question: "What has to survive an upgrade?"
+    diagram_alt: "The GT-DARE access request passes through email verification and administrator review."
+    case_summary: "I developed access and approval workflows and integrated upstream updates across the frontend and backend. In a 37-step test upgrade, I verified that a document kept the metadata used in AI search."
+    evidence_label: "See the backend merge"
+    evidence_url: "https://github.com/gt-ospo/gt-dare-backend/pull/9"
+    frontend_url: "https://github.com/gt-ospo/gt-dare-frontend"
     order: 7
     cv_order: 7
     github_readme_order: 4
-    number: "04"
+    number: "02"
     symbol: "↗"
-    eyebrow: Institutional AI infrastructure
+    eyebrow: "AI for research and education"
     github: https://github.com/gt-ospo/gt-dare-deploy
     tags_card: "Django · React · Podman · Linux"
-    blurb_card: "Deployment, operations, and access/onboarding workflow development for Georgia Tech’s deployment of the open-source DARE research platform."
+    blurb_card: "I help build GT-DARE, Georgia Tech’s deployment of an open-source platform for working with language models and searching research documents."
     blurb_cv: "Deployment and research software engineering through Georgia Tech OSPO: Podman/systemd services, operations documentation, and Django/React access-request and administrator-approval workflows."
     blurb_github: "institutional deployment and research software engineering for DARE through Georgia Tech OSPO."
-    detail_html: >-
-      DARE (Dietrich Analysis Research Education) is an open-source research and conversation platform with multiple language-model providers, document-grounded retrieval, and tool integrations. Through Georgia Tech OSPO, I contribute to its institutional deployment and operation.</p><ul class="record-list"><li><strong>Deployment and operations:</strong> containerized services using Podman and systemd Quadlet, with installation and administration guidance.</li><li><strong>Access and onboarding:</strong> access-request, email-notification, and administrator-approval workflow development across the Django backend and React frontend.</li><li><strong>Deployment readiness:</strong> configuration checks, reverse-proxy routing, and rollout and rollback documentation.</li></ul><p class="work-status">Recent onboarding changes are prepared and locally tested; live email delivery and production rollout remain pending.</p><p>My contributions build on the upstream DARE platform. <a href="https://github.com/gt-ospo/gt-dare-backend">Backend repository ↗</a> · <a href="https://github.com/gt-ospo/gt-dare-frontend">Frontend repository ↗</a>
+    detail_html: "Through the Open Source Program Office, I developed and tested email verification and administrator approval across Django and React. I also work on containerized services, operating instructions and hands-on tutorials for researchers and educators.</p><p>I reconciled both codebases with the upstream project. In a local upgrade rehearsal using a simulated Georgia Tech database, I checked that a test document kept its embedding metadata. The team merged my <a href=\"https://github.com/gt-ospo/gt-dare-backend/pull/9\">backend changes</a> and <a href=\"https://github.com/gt-ospo/gt-dare-frontend/pull/15\">frontend changes</a>."
     show_in_github_readme: true

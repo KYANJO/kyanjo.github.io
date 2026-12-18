@@ -9,6 +9,7 @@ substantively changed reproduces byte-identical output.
 from __future__ import annotations
 
 import json
+from html import escape
 
 from . import dataio as D
 
@@ -212,32 +213,25 @@ def cv_scientific_software_list(projects: dict) -> str:
 
 
 def home_project_card(project: dict) -> str:
-    header = (
-        '<div class="project-top">'
-        f'<span class="project-number">{project["number"]}</span>'
-        f'<span class="project-symbol" aria-hidden="true">{project["symbol"]}</span></div>'
-        f'<p class="eyebrow">{project["eyebrow"]}</p>'
-        f'<h3><a href="software/#{project["id"]}">{project["name"]}</a></h3>'
-        f'<p>{project["blurb_card"]}</p>'
-        f'<p class="tags">{project["tags_card"]}</p>'
+    key = escape(project["id"])
+    href = f"software/#{key}"
+    return (
+        f'<article class="bk-case" id="project-{key}">'
+        f'<p class="eyebrow">{escape(project["eyebrow"])}</p>'
+        f'<h3><a href="{href}">{escape(project["name"])}</a></h3>'
+        f'<img src="assets/images/portfolio/{key}.svg" width="372" height="123" '
+        f'alt="{escape(project["diagram_alt"])}" loading="lazy">'
+        f'<h4>{escape(project["question"])}</h4>'
+        f'<p>{escape(project["case_summary"])}</p>'
+        f'<div class="bk-links"><a href="{href}">Inside {escape(project["name"])} ↗</a>'
+        f'<a href="{escape(project["evidence_url"])}">{escape(project["evidence_label"])} ↗</a>'
+        '</div></article>\n'
     )
-    if project.get("website"):
-        actions = (
-            '<div class="actions">'
-            f'<a class="button primary" href="{project["website"]}">Visit {project["name"]} ↗</a>'
-            f'<a class="button" href="{project["github"]}">GitHub ↗</a></div>'
-        )
-    else:
-        actions = (
-            f'<a class="text-link" href="{project["github"]}">Explore the code '
-            '<span aria-hidden="true">↗</span></a>'
-        )
-    return f'<article class="project-card">{header}{actions}</article>'
 
 
 def home_project_grid(projects: dict) -> str:
     featured = sorted(
-        (p for p in projects["projects"] if p.get("featured")), key=lambda p: p["order"]
+        (p for p in projects["projects"] if p.get("featured")), key=lambda p: p["number"]
     )
     return "".join(home_project_card(p) for p in featured)
 
@@ -298,7 +292,7 @@ def sw_gt_dare_detail(projects: dict) -> str:
     )
     right = (
         f'<div><p class="lead">{p["blurb_card"]}</p><p>{p["detail_html"]}</p>'
-        f'<a class="button primary" href="{p["github"]}">View {p["name"]} on GitHub ↗</a></div>'
+        f'<a class="button primary" href="{p["frontend_url"]}">View {p["name"]} on GitHub ↗</a></div>'
     )
     return left + right
 

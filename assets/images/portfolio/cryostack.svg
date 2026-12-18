@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 123" fill="#12353c" font-family="Arial, sans-serif" font-weight="600" font-size="11">
+<title>A model configuration runs on a cluster or in the cloud, with a record of each experiment.</title>
+<rect width="372" height="123" fill="#f8ede5"/>
+<defs><marker id="tip" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#9a4929"/></marker></defs>
+<path d="M12 45H107V77H12ZM145 12H235V44H145ZM145 79H235V111H145ZM272 45H360V77H272Z" fill="#fff"/>
+<g text-anchor="middle"><text x="59" y="65">Configuration</text><text x="190" y="32">HPC cluster</text><text x="190" y="99">Cloud</text><text x="316" y="65">Run record</text></g>
+<g stroke="#9a4929" stroke-width="1.35" marker-end="url(#tip)"><path d="M108 61L143 28"/><path d="M108 61L143 95"/><path d="M236 28L270 61"/><path d="M236 95L270 61"/></g>
+</svg>

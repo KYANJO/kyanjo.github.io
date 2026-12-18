@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 123" fill="#12353c" font-family="Arial, sans-serif" font-weight="600" font-size="11">
+<title>A glacier flows over its bed and floats beyond the grounding line.</title>
+<rect width="372" height="123" fill="#e6f3f2"/>
+<defs><marker id="tip" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#9a4929"/></marker></defs>
+<path d="M206 65H372V123H206Z" fill="#8cd1ce"/>
+<path d="M0 80L32 77L73 84L105 75L156 84L175 81L205 91L250 113L320 108L372 116V123H0" fill="#a9ccc4"/>
+<path d="M0 80L32 77L73 84L105 75L156 84L175 81L205 91L304 82V63Q142 43 0 28" fill="white" stroke="#00685f" stroke-width="1.2"/>
+<path d="M205 91L250 113L320 108L372 116" stroke="#00685f" fill="none"/>
+<path d="M205 91L256 17" stroke="#173438"/><circle cx="205" cy="91" r="3"/>
+<g stroke="#9a4929" stroke-width="1.5" marker-end="url(#tip)"><path d="M27 22L87 28"/><path d="M150 35L215 43"/><path d="M97 84L72 90"/><path d="M155 94L127 88"/></g>
+<text x="18" y="15">Surface motion</text><text x="262" y="20">Grounding line</text><text x="133" y="65">Ice</text><text x="315" y="95">Ocean</text><text x="16" y="110">Bed</text><text x="75" y="111">Basal resistance</text>
+</svg>
